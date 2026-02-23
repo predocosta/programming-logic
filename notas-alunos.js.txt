@@ -1,0 +1,12 @@
+let NomeAluno = prompt('Qual o nome do(a) aluno? ');
+let NotaAluno = parseInt(prompt('Qual a nota do(a) aluno? '));
+
+if (NotaAluno >= 7){
+    console.log('O aluno foi aprovado na disciplina!')
+}
+
+else if (NotaAluno >= 5 && NotaAluno< 7){
+    console.log('O aluno está de recuperação')
+} else{
+    console.log('O aluno está rerovadissimo!')
+}
